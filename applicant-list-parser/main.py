@@ -50,7 +50,7 @@ def take_tables_paths():  # Возвращает пути до файлов (т�
         try:
             ans = int(input('Хотите поменять папку с таблицами? (1/0)\n'))
             if ans:
-                path_to_tables = input('Введите путь до папки, из которой будут взяты таблицы со списками поступающих'+'\n'+r'Пример: C:\Users\trydov1k\OneDrive\Desktop\Списки поступающих'+'\n')
+                path_to_tables = input('Введите путь до папки, из которой будут взяты таблицы со списками поступающих'+'\n'+r'Пример: C:\Admissions\2025'+'\n')
                 for root, dirs, files in os.walk(path_to_tables):
                     for file in files:
                         if file.endswith('.csv'):

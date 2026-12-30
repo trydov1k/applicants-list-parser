@@ -1,0 +1,21 @@
+# Python environments and generated files
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+
+# Local settings and applicant data
+settings.json
+*.csv
+*.xlsx
+*.xls
+/applicant-list-parser/tables/*
+/applicant-list-parser/sampletables/*
+/applicant-list-parser/readytables/*
+!/applicant-list-parser/tables/.gitkeep
+!/applicant-list-parser/sampletables/.gitkeep
+!/applicant-list-parser/readytables/.gitkeep
